@@ -18,9 +18,7 @@ Sample Output 2:
 Divya
 Explanation: Divya earns the maximum salary of 90,000, which is the highest among all employees.
 
-Given an array containing the marks of students, print all the marks greater than or equal to 40.
 
-Input: [25, 65, 80, 35, 90, 40]
 """
 emp_names = ["Kiran", "Meena", "John", "Divya", "Sam"]
 salary = [60000, 85000, 75000, 90000, 50000]
